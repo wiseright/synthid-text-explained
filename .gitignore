@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets — never commit tokens
+.env
+*.token
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data — generated outputs are not committed
+data/
